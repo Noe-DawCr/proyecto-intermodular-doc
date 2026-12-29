@@ -1,4 +1,10 @@
-# Instalación
+### 3. Abrir el proyecto
+
+Para abrir el proyecto, se puede utilizar **Visual Studio Code**.
+
+Desde Visual Studio Code, seleccionamos **Archivo → Abrir carpeta** y elegimos la carpeta `proyecto-intermodular-doc`.
+
+Una vez seleccionada la carpeta, se mostrarán todos los archivos y carpetas del proyecto en el explorador de Visual Studio Code.# Instalación
 
 ## Requisitos previos
 
@@ -31,15 +37,17 @@ cd proyecto-intermodular-doc
 
 ### 3. Abrir el proyecto
 
-El proyecto se puede abrir utilizando Visual Studio Code:
+Para abrir el proyecto, se puede utilizar **Visual Studio Code**.
 
-```bash
-code .
-```
+Desde Visual Studio Code, seleccionamos **Archivo → Abrir carpeta** y elegimos la carpeta `proyecto-intermodular-doc`.
+
+Una vez seleccionada la carpeta, se mostrarán todos los archivos y carpetas del proyecto en el explorador de Visual Studio Code.
+
 
 ## Configuración
 
-Una vez abierto el proyecto, se deben comprobar los archivos de configuración y asegurarse de que la conexión con la base de datos MySQL está correctamente configurada.
+Una vez abierto el proyecto, se deben comprobar los archivos de configuración y asegurarse de que la conexión con la base de datos MySQL está correctamente configurada. 
+
 
 ## Comprobación
 
