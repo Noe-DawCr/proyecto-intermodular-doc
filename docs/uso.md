@@ -68,6 +68,6 @@ A continuación se muestran algunas capturas de la aplicación.
 
 ### Monitorización de la red
 
-![Monitorización de la red](img/monitorizacionRed.png)
+![Monitorización de la red](img/MonitorizacionRed.png)
 
 *Imagen 3. Información sobre el estado de la red.*
